@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Copy of Smart Scheduler AI",
+  "description": "An intelligent college timetable management system powered by Gemini AI. Handles automatic scheduling, conflict resolution, and smart teacher substitution suggestions.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
